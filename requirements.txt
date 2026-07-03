@@ -1,0 +1,6 @@
+Python Libraries:
+
+numpy
+xdtool
+subprocess
+
