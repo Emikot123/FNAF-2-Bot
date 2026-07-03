@@ -1,6 +1,5 @@
-Python Libraries:
 
+time
 numpy
-xdtool
 subprocess
 
