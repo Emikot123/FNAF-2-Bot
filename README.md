@@ -13,3 +13,14 @@ The bot uses screenshots, pixel color detection, and Xdotools actions to react t
 - Mask control
 - Simple loop-based automation
 
+## Requirements
+
+- FNAF 2
+- Python Libraries (Mentioned in requirements.txt)
+
+## Extra
+
+When trying to edit code or view it, it may look weird. The reason is the display size and the OS used.
+I have a 1920*1080 display and Ubuntu Wayland. Better way to access and use my code is by changing it yourself,
+because it will work probably by pyautogui for example. Research and edit my code so the Display will be like yours,
+and the OS used to run with it.
