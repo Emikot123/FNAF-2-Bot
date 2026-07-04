@@ -41,7 +41,7 @@ def screenshot():
         monitor = sct.monitor[1]
         frame = sct.grab(monitor)
         return frame
-    
+
 def abs_move(x: int, y: int):
     subprocess.run(
         ["ydotool", "mousemove", "-a", "--", str(x), str(y)]
@@ -55,29 +55,37 @@ def rel_move(x: int, y: int):
 def smooth_move(start, end, duration, steps):
     abs_move(start[0], start[1])
     time_per_step = duration / steps
-    
+
     dis_x = end[0] - start[0]
     dis_y = end[1] - start[1]
-    
+
     prev_x, prev_y = 0, 0
-    
+
     for i in range(1, steps + 1):
         target_x = int(dis_x * i / steps)
         target_y = int(dis_y * i / steps)
-        
+
         rel_move(target_x - prev_x, target_y - prev_y)
-        
+
         prev_x, prev_y = target_x, target_y
         sleep(time_per_step)
 
-sleep(5)
 
-def quick_mask():
+
+def mask():
     abs_move(400, 1000)
-    sleep(0.4)
-    abs_move(100, 100)
     sleep(0.05)
-    smooth_move([552, 455], [275, 1040], 3.0, 100)
-    
+    abs_move(100, 100)
+    sleep(5.5)
+    smooth_move([552, 455], [275, 1040], 0.5, 100)
+    abs_move(400, 400)
 
-quick_mask()
+
+def open_camera():
+    abs_move(1170, 1019)
+    sleep(0.05)
+    abs_move(100, 100)
+    sleep(2)
+    smooth_move([1129, 538], [1129, 1040], 0.3, 100)
+    sleep(2)
+    abs_move(400, 400)
