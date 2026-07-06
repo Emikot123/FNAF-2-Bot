@@ -1,0 +1,106 @@
+{
+  "FNAF 2 BOT": {
+    "version": "0.1"
+  },
+  "animatronics": [
+    {
+      "name": "Toy Bonnie",
+      "wear_mask": true,
+      "flashlight": false,
+      "colors": [
+        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
+        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
+        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
+        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
+      ]
+    },
+    {
+      "name": "Toy Freddy",
+      "wear_mask": true,
+      "flashlight": false,
+      "colors": [
+        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
+        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
+        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
+        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
+      ]
+    },
+    {
+      "name": "Toy Chica",
+      "wear_mask": true,
+      "flashlight": false,
+      "colors": [
+        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
+        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
+        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
+        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
+      ]
+    },
+    {
+      "name": "Mangle",
+      "wear_mask": true,
+      "flashlight": false,
+      "colors": [
+        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
+        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
+        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
+        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
+      ]
+    },
+    {
+      "name": "Withered Chica",
+      "wear_mask": true,
+      "flashlight": false,
+      "colors": [
+        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
+        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
+        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
+        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
+      ]
+    },
+    {
+      "name": "Withered Bonnie",
+      "wear_mask": true,
+      "flashlight": false,
+      "colors": [
+        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
+        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
+        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
+        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
+      ]
+    },
+    {
+      "name": "Puppet",
+      "wear_mask": false,
+      "flashlight": false,
+      "colors": [
+        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
+        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
+        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
+        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
+      ]
+    },
+    {
+      "name": "Balloon Boy",
+      "wear_mask": true,
+      "flashlight": false,
+      "colors": [
+        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
+        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
+        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
+        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
+      ]
+    },
+    {
+      "name": "Golden Freddy",
+      "wear_mask": true,
+      "flashlight": false,
+      "colors": [
+        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
+        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
+        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
+        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
+      ]
+    }
+  ]
+}

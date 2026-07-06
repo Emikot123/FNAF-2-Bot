@@ -1,13 +1,14 @@
 import subprocess
+from operator import sub
 from time import sleep
+
 import mss
 import numpy
 
+
 def window_id():
     window = subprocess.run(
-        ["xdotool", "search", "--name", "Five Nights"],
-        capture_output=True,
-        text=True
+        ["xdotool", "search", "--name", "Five Nights"], capture_output=True, text=True
     )
     id = window.stdout.split()[0]
     return id
@@ -15,9 +16,7 @@ def window_id():
 
 def screen_geometry(id: str):
     window = subprocess.run(
-        ["xdotool", "getwindowgeometry", "--shell", id],
-        capture_output = True,
-        text = True
+        ["xdotool", "getwindowgeometry", "--shell", id], capture_output=True, text=True
     )
     info = {}
     factors = window.stdout.strip().split("\n")
@@ -29,10 +28,7 @@ def screen_geometry(id: str):
     width = int(info["WIDTH"])
     height = int(info["HEIGHT"])
 
-    useful = {
-        "width": width,
-        "height": height
-    }
+    useful = {"width": width, "height": height}
     return useful
 
 
@@ -42,15 +38,14 @@ def screenshot():
         frame = sct.grab(monitor)
         return frame
 
+
 def abs_move(x: int, y: int):
-    subprocess.run(
-        ["ydotool", "mousemove", "-a", "--", str(x), str(y)]
-    )
+    subprocess.run(["ydotool", "mousemove", "-a", "--", str(x), str(y)])
+
 
 def rel_move(x: int, y: int):
-    subprocess.run(
-        ["ydotool", "mousemove", "--", str(x), str(y)]
-    )
+    subprocess.run(["ydotool", "mousemove", "--", str(x), str(y)])
+
 
 def smooth_move(start, end, duration, steps):
     abs_move(start[0], start[1])
@@ -71,21 +66,37 @@ def smooth_move(start, end, duration, steps):
         sleep(time_per_step)
 
 
-
 def mask():
     abs_move(400, 1000)
     sleep(0.05)
-    abs_move(100, 100)
+    abs_move(960, 540)
     sleep(5.5)
     smooth_move([552, 455], [275, 1040], 0.5, 100)
     abs_move(400, 400)
 
 
-def open_camera():
-    abs_move(1170, 1019)
-    sleep(0.05)
-    abs_move(100, 100)
-    sleep(2)
-    smooth_move([1129, 538], [1129, 1040], 0.3, 100)
-    sleep(2)
-    abs_move(400, 400)
+def camera_first(time):
+    abs_move(960, 540)
+    sleep(0.03)
+    smooth_move([960, 540], [1375, 1019], 0.3, 100)
+    sleep(1)
+    abs_move(1784, 656)
+    subprocess.run(["xdotool", "click", "1"])
+    sleep(1)
+    abs_move(811, 842)
+    subprocess.run(["xdotool", "mousedown", "1"])
+    sleep(time)
+    subprocess.run(["xdotool", "mouseup", "1"])
+    smooth_move([811, 842], [1154, 1023], 0.3, 100)
+
+
+def camera(time):
+    abs_move(960, 540)
+    sleep(0.03)
+    smooth_move([960, 540], [1375, 1019], 0.3, 100)
+    sleep(1)
+    abs_move(811, 842)
+    subprocess.run(["xdotool", "mousedown", "1"])
+    sleep(time)
+    subprocess.run(["xdotool", "mouseup", "1"])
+    smooth_move([811, 842], [1154, 1023], 0.3, 100)
