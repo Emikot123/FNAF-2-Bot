@@ -2,9 +2,6 @@ import subprocess
 from operator import sub
 from time import sleep
 
-import mss
-import numpy
-
 
 def window_id():
     window = subprocess.run(
@@ -30,13 +27,6 @@ def screen_geometry(id: str):
 
     useful = {"width": width, "height": height}
     return useful
-
-
-def screenshot():
-    with mss.mss() as sct:
-        monitor = sct.monitor[1]
-        frame = sct.grab(monitor)
-        return frame
 
 
 def abs_move(x: int, y: int):
@@ -71,7 +61,7 @@ def mask():
     sleep(0.05)
     abs_move(960, 540)
     sleep(5.5)
-    smooth_move([552, 455], [275, 1040], 0.5, 100)
+    smooth_move([552, 455], [660, 1030], 0.5, 100)
     abs_move(400, 400)
 
 
@@ -100,3 +90,8 @@ def camera(time):
     sleep(time)
     subprocess.run(["xdotool", "mouseup", "1"])
     smooth_move([811, 842], [1154, 1023], 0.3, 100)
+
+
+def first_night():
+    abs_move(189, 650)
+    sleep(29)

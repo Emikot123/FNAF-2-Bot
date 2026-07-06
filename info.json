@@ -4,36 +4,87 @@
   },
   "animatronics": [
     {
-      "name": "Toy Bonnie",
+      "name": "Bonnie",
       "wear_mask": true,
       "flashlight": false,
       "colors": [
-        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
-        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
-        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
-        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
+        {
+          "label": "chest_left_tear",
+          "x": 906,
+          "y": 464,
+          "rgb": [61, 71, 117],
+          "radius": 35
+        },
+        {
+          "label": "chest_right_tear",
+          "x": 1056,
+          "y": 448,
+          "rgb": [40, 42, 90],
+          "radius": 20
+        },
+        {
+          "label": "knee_tear",
+          "x": 1079,
+          "y": 695,
+          "rgb": [34, 39, 87],
+          "radius": 30
+        }
       ]
     },
     {
-      "name": "Toy Freddy",
-      "wear_mask": true,
-      "flashlight": false,
+      "name": "Foxy",
+      "wear_mask": false,
+      "flashlight": true,
       "colors": [
-        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
-        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
-        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
-        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
+        {
+          "label": "eye_left",
+          "x": 941,
+          "y": 475,
+          "rgb": [60, 96, 90],
+          "radius": 15
+        },
+        {
+          "label": "eye_right",
+          "x": 975,
+          "y": 466,
+          "rgb": [62, 94, 91],
+          "radius": 15
+        },
+        {
+          "label": "mouth",
+          "x": 956,
+          "y": 526,
+          "rgb": [61, 105, 101],
+          "radius": 18
+        }
       ]
     },
     {
-      "name": "Toy Chica",
+      "name": "Freddy",
       "wear_mask": true,
       "flashlight": false,
       "colors": [
-        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
-        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
-        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
-        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
+        {
+          "label": "cheek",
+          "x": 852,
+          "y": 295,
+          "rgb": [134, 79, 57],
+          "radius": 20
+        },
+        {
+          "label": "mouth_gap",
+          "x": 902,
+          "y": 392,
+          "rgb": [73, 74, 81],
+          "radius": 18
+        },
+        {
+          "label": "torn_belly",
+          "x": 912,
+          "y": 574,
+          "rgb": [117, 75, 57],
+          "radius": 25
+        }
       ]
     },
     {
@@ -41,65 +92,160 @@
       "wear_mask": true,
       "flashlight": false,
       "colors": [
-        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
-        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
-        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
-        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
-      ]
-    },
-    {
-      "name": "Withered Chica",
-      "wear_mask": true,
-      "flashlight": false,
-      "colors": [
-        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
-        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
-        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
-        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
-      ]
-    },
-    {
-      "name": "Withered Bonnie",
-      "wear_mask": true,
-      "flashlight": false,
-      "colors": [
-        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
-        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
-        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
-        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
-      ]
-    },
-    {
-      "name": "Puppet",
-      "wear_mask": false,
-      "flashlight": false,
-      "colors": [
-        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
-        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
-        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
-        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
+        {
+          "label": "ear",
+          "x": 1738,
+          "y": 720,
+          "rgb": [75, 48, 96],
+          "radius": 35
+        },
+        {
+          "label": "forehead",
+          "x": 1839,
+          "y": 749,
+          "rgb": [87, 84, 110],
+          "radius": 25
+        },
+        {
+          "label": "cheek",
+          "x": 1824,
+          "y": 850,
+          "rgb": [100, 43, 84],
+          "radius": 30
+        }
       ]
     },
     {
       "name": "Balloon Boy",
-      "wear_mask": true,
+      "wear_mask": false,
       "flashlight": false,
       "colors": [
-        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
-        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
-        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
-        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
+        {
+          "label": "forehead_left",
+          "x": 90,
+          "y": 738,
+          "rgb": [52, 44, 43],
+          "radius": 15
+        },
+        {
+          "label": "forehead_right",
+          "x": 150,
+          "y": 754,
+          "rgb": [55, 55, 65],
+          "radius": 15
+        },
+        {
+          "label": "cheek",
+          "x": 90,
+          "y": 806,
+          "rgb": [58, 56, 56],
+          "radius": 15
+        }
       ]
     },
     {
-      "name": "Golden Freddy",
+      "name": "Toy Freddy",
       "wear_mask": true,
       "flashlight": false,
       "colors": [
-        { "label": "eye", "x": 640, "y": 300, "rgb": [80, 60, 120] },
-        { "label": "face", "x": 660, "y": 340, "rgb": [40, 30, 60] },
-        { "label": "ear", "x": 610, "y": 250, "rgb": [30, 20, 45] },
-        { "label": "body", "x": 650, "y": 420, "rgb": [25, 15, 40] }
+        {
+          "label": "hat_band",
+          "x": 1160,
+          "y": 99,
+          "rgb": [136, 45, 36],
+          "radius": 25
+        },
+        {
+          "label": "eyebrow",
+          "x": 1240,
+          "y": 126,
+          "rgb": [116, 65, 45],
+          "radius": 18
+        },
+        {
+          "label": "arm",
+          "x": 1068,
+          "y": 682,
+          "rgb": [111, 59, 39],
+          "radius": 25
+        }
+      ]
+    },
+    {
+      "name": "Old Chica",
+      "wear_mask": false,
+      "flashlight": true,
+      "colors": [
+        {
+          "label": "head_top",
+          "x": 950,
+          "y": 58,
+          "rgb": [111, 116, 38],
+          "radius": 15
+        },
+        {
+          "label": "left_arm",
+          "x": 732,
+          "y": 464,
+          "rgb": [111, 112, 39],
+          "radius": 30
+        }
+      ]
+    },
+    {
+      "name": "Toy Bonnie",
+      "wear_mask": true,
+      "flashlight": false,
+      "colors": [
+        {
+          "label": "ear",
+          "x": 1759,
+          "y": 702,
+          "rgb": [49, 112, 156],
+          "radius": 20
+        },
+        {
+          "label": "cheek_dot",
+          "x": 1766,
+          "y": 828,
+          "rgb": [46, 65, 72],
+          "radius": 12
+        },
+        {
+          "label": "hand",
+          "x": 1830,
+          "y": 958,
+          "rgb": [20, 105, 169],
+          "radius": 20
+        }
+      ]
+    },
+    {
+      "name": "Toy Chica",
+      "wear_mask": true,
+      "flashlight": false,
+      "colors": [
+        {
+          "label": "cheek_dot",
+          "x": 104,
+          "y": 810,
+          "rgb": [107, 66, 37],
+          "radius": 12
+        },
+        {
+          "label": "cheek",
+          "x": 142,
+          "y": 806,
+          "rgb": [73, 52, 9],
+          "radius": 18
+        },
+        {
+          "label": "hand",
+          "x": 109,
+          "y": 963,
+          "rgb": [98, 59, 6],
+          "radius": 20
+        }
       ]
     }
   ]
