@@ -1,3 +1,5 @@
+## I am sorry but this project is abandoned and I will return it, the issue for abandonment was that I don't have enough knowledge to program such automation bot.
+
 # FNAF 2 Bot
 
 A Python automation bot for Five Nights at Freddy's 2.
